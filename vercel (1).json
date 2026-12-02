@@ -1,0 +1,9 @@
+{
+  "crons": [
+    { "path": "/api/cron?p=0", "schedule": "0 5 * * *" },
+    { "path": "/api/cron?p=1", "schedule": "0 6 * * *" },
+    { "path": "/api/cron?p=2", "schedule": "0 7 * * *" },
+    { "path": "/api/cron?p=3", "schedule": "0 8 * * *" }
+  ],
+  "functions": { "api/cron.js": { "maxDuration": 60 } }
+}
