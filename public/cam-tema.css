@@ -1,0 +1,47 @@
+/* ===== TURAN MEDYA – CAM (GLASS) TEMA =====
+   Ana sitenin <style> etiketinin EN SONUNA (</style> öncesine) yapıştır.
+   Üyelik sayfasındaki ızgara, cam kartlar, parlayan butonlar ve renk paletiyle aynıdır. */
+:root{--bg:#071436;--card:rgba(255,255,255,.07);--tx:#fff;--mut:#9fb2d8;--bd:rgba(255,255,255,.13);--nv:#071436;--ac:#2f7bff;--lt:#4aa3ff;--gl:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04));--gs:0 22px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.14);--gr:rgba(74,163,255,.05)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eaf1fd;--tx:#0b1f4b;--mut:#51628a;--bd:rgba(11,31,75,.12);--gl:linear-gradient(160deg,rgba(255,255,255,.85),rgba(255,255,255,.55));--gs:0 14px 40px rgba(30,70,160,.14),inset 0 1px 0 #fff;--gr:rgba(11,31,75,.06)}}
+:root[data-theme="light"]{--bg:#eaf1fd;--tx:#0b1f4b;--mut:#51628a;--bd:rgba(11,31,75,.12);--gl:linear-gradient(160deg,rgba(255,255,255,.85),rgba(255,255,255,.55));--gs:0 14px 40px rgba(30,70,160,.14),inset 0 1px 0 #fff;--gr:rgba(11,31,75,.06)}
+:root[data-theme="dark"]{--bg:#071436}
+body{background:radial-gradient(1100px 700px at 85% -10%,rgba(24,55,138,.9),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(13,42,102,.9),transparent 55%),var(--bg);background-attachment:fixed;min-height:100vh;overflow-x:hidden}
+html::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(var(--gr) 1px,transparent 1px),linear-gradient(90deg,var(--gr) 1px,transparent 1px);background-size:46px 46px}
+html::after{content:"";position:fixed;width:380px;height:380px;border-radius:50%;background:var(--ac);filter:blur(80px);opacity:.28;top:-110px;right:-90px;pointer-events:none;z-index:0;animation:tmfl 14s ease-in-out infinite}
+@keyframes tmfl{50%{transform:translate(30px,40px) scale(1.12)}}
+.wx,.top,nav,.tick,main,footer{position:relative;z-index:1}nav{position:sticky}
+.top{background:rgba(7,20,54,.72)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(74,163,255,.25)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand img{box-shadow:0 0 0 2px rgba(74,163,255,.45),0 6px 20px rgba(47,123,255,.4)!important}
+nav{background:rgba(7,20,54,.78)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:0!important;border-bottom:1px solid rgba(74,163,255,.2)}
+nav .w{padding:6px 14px;gap:6px}
+nav a{border:1px solid transparent!important;border-radius:999px;padding:8px 14px!important;transition:.25s}
+nav a:hover,nav a.on{background:rgba(47,123,255,.3);border-color:rgba(255,255,255,.28)!important}
+.wx{background:rgba(4,12,34,.85)}
+.tick{background:rgba(255,255,255,.06)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:none!important}
+.tick b{border-radius:999px;box-shadow:0 0 16px rgba(217,58,58,.55)}
+/* Cam kartlar */
+.card,.row,.pop,.panel,.art,.ec,.st div,.ph{background:var(--gl)!important;border:1px solid var(--bd)!important;border-radius:22px!important;box-shadow:var(--gs)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.row{border-radius:16px!important}.st div{border-radius:14px!important}
+.card,.row{transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover,.row:hover{transform:translateY(-4px);border-color:rgba(74,163,255,.6)!important;box-shadow:0 18px 44px rgba(47,123,255,.35),inset 0 1px 0 rgba(255,255,255,.2)!important}
+.main{border-radius:24px!important;border:1px solid rgba(255,255,255,.18);box-shadow:0 22px 60px rgba(0,0,0,.45)!important}
+.tag{display:inline-block;padding:3px 11px;border-radius:99px;background:rgba(74,163,255,.18);border:1px solid rgba(74,163,255,.35);color:var(--lt)}
+/* Parlayan cam butonlar */
+.btn,.uye{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--ac),var(--lt))!important;color:#fff!important;border:0!important;border-radius:14px!important;padding:11px 20px!important;font-weight:700;box-shadow:0 10px 26px rgba(47,123,255,.45),inset 0 1px 0 rgba(255,255,255,.3)!important;transition:transform .2s,box-shadow .2s}
+.btn::after,.uye::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transition:left .6s}
+.btn:hover,.uye:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(47,123,255,.6)!important}
+.btn:hover::after,.uye:hover::after{left:140%}.btn:active,.uye:active{transform:scale(.97)}
+.btn.o{background:rgba(255,255,255,.08)!important;color:var(--tx)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important}
+.btn.d{background:linear-gradient(135deg,#e5384e,#ff6b7a)!important;box-shadow:0 8px 22px rgba(229,56,78,.4)!important}
+.uye{flex:none;display:inline-flex;align-items:center;border-radius:999px!important;padding:11px 24px!important;font-size:14px;background:linear-gradient(135deg,rgba(47,123,255,.7),rgba(74,163,255,.3))!important;border:1px solid rgba(255,255,255,.4)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 28px rgba(47,123,255,.45),inset 0 1px 0 rgba(255,255,255,.5)!important}
+/* Formlar */
+input,select,textarea{background:rgba(4,12,34,.55)!important;color:#fff!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:12px!important;padding:13px 14px!important;transition:.25s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--lt)!important;box-shadow:0 0 0 4px rgba(74,163,255,.2)}
+select option{color:#000}
+.bar{background:linear-gradient(90deg,var(--ac),var(--lt));box-shadow:0 0 12px rgba(47,123,255,.6)}
+.sb{background:rgba(255,255,255,.16);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3)}
+footer{background:rgba(4,12,34,.8)!important;backdrop-filter:blur(14px);border-top:1px solid rgba(74,163,255,.25)}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:rgba(74,163,255,.3);border-radius:10px}
+@media(max-width:560px){.uye{padding:9px 16px!important;font-size:13px}.brand img{height:56px!important;width:56px!important}}
+@media(prefers-reduced-motion:reduce){*,html::after{animation:none!important;transition:none!important}}
