@@ -274,4 +274,66 @@ addEventListener('hashchange',()=>{msg='';edit=null;R();scrollTo(0,0)});R();
  db.collection('views').onSnapshot(s=>{S.views={};s.docs.forEach(d=>S.views[d.id]=d.data().n||0);rr()},()=>{});
  db.doc('settings/main').onSnapshot(s=>{const d=s.data();if(d)S.cfg={ticker:d.ticker||[],cats:d.cats&&d.cats.length?d.cats:DC,social:d.social||{}};rr()},()=>{});
 })();
-</script></body></html>
+</script>
+<style>
+html:root:root:root{--bg:#071436;--card:rgba(255,255,255,.08);--tx:#fff;--mut:#9fb2d8;--bd:rgba(255,255,255,.13);--nv:#071436;--ac:#2f7bff;--lt:#4aa3ff;color-scheme:dark}
+html{background:#071436}
+html::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(380px 380px at 100% 0,rgba(47,123,255,.33),transparent 70%),radial-gradient(300px 300px at 0 100%,rgba(74,163,255,.33),transparent 70%),radial-gradient(1100px 700px at 85% -10%,#18378a,transparent 60%),radial-gradient(900px 600px at -10% 110%,#0d2a66,transparent 55%),linear-gradient(rgba(74,163,255,.05) 1px,transparent 1px) 0 0/46px 46px,linear-gradient(90deg,rgba(74,163,255,.05) 1px,transparent 1px) 0 0/46px 46px,#071436}
+html::after{display:none!important}
+body{background:transparent!important;color:#fff;font:15px/1.55 system-ui,'Segoe UI',Roboto,sans-serif!important;min-height:100vh;overflow-x:visible!important}
+body>a.uye{display:none!important}
+.top{background:rgba(7,20,54,.72)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(74,163,255,.2)!important}
+.top .w{display:block;padding-right:14px!important}
+.brand img{box-shadow:0 0 0 2px rgba(74,163,255,.45),0 6px 20px rgba(47,123,255,.4)!important}
+nav{display:flex;align-items:center;gap:8px;padding:0 max(14px,calc((100% - 1180px)/2 + 14px));background:rgba(7,20,54,.8)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:0!important;border-bottom:1px solid rgba(74,163,255,.2)!important;position:sticky;top:env(safe-area-inset-top,0px);z-index:8}
+nav .w{flex:1;min-width:0;max-width:none;margin:0;padding:6px 0;gap:6px}
+nav .w a{border:1px solid transparent!important;border-radius:999px;padding:8px 14px!important}
+nav .w a:hover,nav .w a.on{background:rgba(47,123,255,.3);border-color:rgba(255,255,255,.25)!important}
+nav a.uye{position:relative;top:auto;right:auto;flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 18px!important;border-radius:999px!important;font-size:14px;font-weight:700;color:#fff!important;white-space:nowrap;background:linear-gradient(135deg,rgba(47,123,255,.8),rgba(74,163,255,.35))!important;border:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 22px rgba(47,123,255,.45),inset 0 1px 0 rgba(255,255,255,.4)!important}
+nav a.uye:hover{background:linear-gradient(135deg,rgba(47,123,255,.95),rgba(74,163,255,.5))!important}
+nav a.uye svg{flex:none}
+.wx{background:rgba(4,12,34,.92)}
+.tick{background:rgba(255,255,255,.06)!important;border-bottom:1px solid rgba(255,255,255,.1)!important;box-shadow:none!important}
+.card,.row,.pop,.panel,.art,.ec,.st div,.ph{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04))!important;border:1px solid rgba(255,255,255,.13)!important;border-radius:22px!important;box-shadow:0 12px 34px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.14)!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+.row{border-radius:16px!important}.st div{border-radius:16px!important}
+.art,.panel{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:22px}
+.card:hover,.row:hover{transform:none}
+@media(hover:hover){.card,.row{transition:transform .25s,border-color .25s}.card:hover,.row:hover{transform:translateY(-3px);border-color:rgba(74,163,255,.6)!important}}
+.main{border-radius:24px!important;border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 44px rgba(0,0,0,.4)!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;position:relative;overflow:hidden;padding:12px 20px!important;border-radius:14px!important;font-weight:700;font-size:14px;color:#fff!important;background:linear-gradient(135deg,var(--ac),var(--lt))!important;border:0!important;box-shadow:0 10px 26px rgba(47,123,255,.45),inset 0 1px 0 rgba(255,255,255,.3)!important}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transition:left .6s}
+.btn:hover::after{left:140%}
+.btn.o{background:rgba(255,255,255,.08)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)!important}
+.btn.d{background:linear-gradient(135deg,#e5384e,#ff6b7a)!important;box-shadow:0 8px 22px rgba(229,56,78,.4)!important}
+input,select,textarea{background:rgba(4,12,34,.55)!important;color:#fff!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:12px!important;padding:13px 14px!important}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--lt)!important;box-shadow:0 0 0 4px rgba(74,163,255,.2)}
+select option{color:#000}
+label{color:var(--mut)}
+.tag{display:inline-block;padding:3px 11px;border-radius:99px;background:rgba(74,163,255,.18);border:1px solid rgba(74,163,255,.35);color:var(--lt)}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:99px;font-size:11px;font-weight:700;background:rgba(74,163,255,.18);color:var(--lt);border:1px solid rgba(74,163,255,.35)}
+.pill.k{background:rgba(255,200,60,.15);color:#ffc83c;border-color:rgba(255,200,60,.4)}
+.grad{background:linear-gradient(90deg,#fff,var(--lt));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bigic{width:76px;height:76px;margin:0 auto 12px;border-radius:24px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,rgba(47,123,255,.5),rgba(74,163,255,.15));box-shadow:0 14px 34px rgba(47,123,255,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.art.lg{max-width:520px;text-align:center}.art.lg h1{font-size:30px;margin:6px 0}
+.bar{background:linear-gradient(90deg,var(--ac),var(--lt));box-shadow:0 0 12px rgba(47,123,255,.6)}
+.sb{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+footer{background:rgba(7,20,54,.78)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(74,163,255,.2)!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>
+(function(){
+var S='fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"';
+var crown=function(n){return '<svg width="'+n+'" height="'+n+'" viewBox="0 0 24 24" '+S+'><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg>'};
+var user='<svg width="16" height="16" viewBox="0 0 24 24" '+S+'><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg>';
+var nv=document.querySelector('nav');
+if(nv&&!nv.querySelector('.uye')){var a=document.createElement('a');a.className='uye';a.href='https://turan-medya-uyelik.vercel.app';a.target='_blank';a.rel='noopener';a.innerHTML=user+'Üye ol';nv.appendChild(a)}
+document.querySelectorAll('footer small').forEach(function(s){if(/^Founder:/.test(s.textContent)&&!s.dataset.k){s.outerHTML='<span class="pill k">'+crown(14)+'Kurucu</span> <small data-k="1">Şahin Ağakişiyev</small>'}});
+var app=document.getElementById('app');
+function fix(){
+var b=document.querySelector('#app .art:not(.lg) button[onclick="login()"]');
+if(b){var c=b.closest('.art');c.outerHTML='<div class="art lg"><div class="bigic">'+crown(34)+'</div><h1 class="grad">Yönetici girişi</h1><p class="sum">Devam etmek için yönetici şifresini gir</p><p><span class="pill k">Kurucu</span></p><button class="btn" onclick="login()">Giriş yap</button></div>'}
+document.querySelectorAll('#app h2.sec').forEach(function(h){if(/Yönetim Paneli/.test(h.textContent)&&!h.dataset.k){h.dataset.k='1';h.insertAdjacentHTML('beforeend','<span class="pill k">'+crown(14)+'Kurucu</span>')}})}
+if(app){new MutationObserver(fix).observe(app,{childList:true});fix()}
+})();
+</script>
+</body></html>
